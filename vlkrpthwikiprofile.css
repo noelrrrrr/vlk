@@ -54,8 +54,7 @@
   border-right: 1px solid #333;
   height: 100%;
   background-size: cover !important;
-  background: url(https://iili.io/FMDeiQe.gif), var(--img) center/cover;
-  background-blend-mode: screen;
+  background: var(--img) center/cover;
 }
 
 #noelrrrrr .infobox-figurevlk {
