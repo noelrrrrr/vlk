@@ -54,7 +54,7 @@
   border-right: 1px solid #333;
   height: 100%;
   background-size: cover !important;
-  background: var(--gif), var(--img) center/cover;
+  background: url(https://iili.io/FMDeiQe.gif), var(--img) center/cover;
   background-blend-mode: screen;
 }
 
