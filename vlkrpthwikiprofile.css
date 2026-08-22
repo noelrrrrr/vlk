@@ -54,10 +54,31 @@
   border-right: 1px solid #333;
   height: 100%;
   background-size: cover !important;
+  background: var(--gif), var(--img) center/cover;
+  background-blend-mode: screen;
+}
+
+#noelrrrrr .infobox-figurevlk {
+  width: 99.5%;
+  aspect-ratio: 3/4;
+  border-left: 1px solid #333;
+  border-right: 1px solid #333;
+  height: 100%;
+  background-size: cover !important;
   background: url(https://iili.io/FMDeiQe.gif), var(--img) center/cover;
   background-blend-mode: screen;
 }
 
+#noelrrrrr .infobox-figureabel {
+  width: 99.5%;
+  aspect-ratio: 3/4;
+  border-left: 1px solid #333;
+  border-right: 1px solid #333;
+  height: 100%;
+  background-size: cover !important;
+  background: url(https://i.pinimg.com/originals/1f/a8/4f/1fa84f1d7d4ad96dd51f81804847967a.gif), var(--img) center/cover;
+  background-blend-mode: screen;
+}
 #noelrrrrr .infobox-sub-title {
   background: var(--accent2);
   color: #fff;
