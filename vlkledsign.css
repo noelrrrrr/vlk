@@ -10,6 +10,16 @@
     font-weight: 400;
     src: local('Kathiega Swash'), url('https://fonts.cdnfonts.com/s/106949/Kathiegaswash-7B4eE.woff') format('woff');
 }
+@font-face {
+    font-family:'AmaticSC'; 
+    src: url("https://noelrrrrr.github.io/vlk/AmaticSC-Bold.ttf");}
+@font-face {
+    font-family:'Bastliga One'; 
+    src: url("https://noelrrrrr.github.io/vlk/BastligaOne.otf");}
+@font-face {
+    font-family:'Benegraphic'; 
+    src: url("https://noelrrrrr.github.io/vlk/Benegraphic.otf");}
+
 .nrledlight {
   color: #fff; 
   text-shadow: 0 0 5px #fff, 0 0 10px #666999, 0 0 15px #666999; 
